@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Media Producer",
+  "description": "A production-grade full-stack studio integrated with Gemini 2.5 Multimodal APIs and persistent project storage.",
+  "requestFramePermissions": []
+}
